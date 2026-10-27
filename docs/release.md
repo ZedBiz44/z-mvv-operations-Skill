@@ -1,6 +1,6 @@
 # Initial Marsha release
 
-Date: 2026-10-26 | Maintainer: Cody | State: Installed; scenario checks passed; operational access blocked
+Date: 2026-10-26 | Maintainer: Cody | State: Installed; scenario and source-access checks passed; ready for venture intake
 
 ## Scope and authority
 
@@ -29,7 +29,7 @@ VPS1 hostname srv1404026; container marsha; node user. OpenClaw reported 2026.10
 
 Before installation, verify the exact destination and preserve any existing version outside the discovery root. For this new skill, retain the validated package in the source checkout. To roll back, move only `skills/z-mvv-operations` into the recorded release evidence directory outside `skills`, then confirm it is absent from `openclaw skills info z-mvv-operations --agent main --json`. To recover, restore the validated package and verify hashes and discovery again. Do not remove unrelated files or restart active work.
 
-## Results
+## Initial results (before authorized access repair)
 
 Runtime source commit: `ba99850184935e9688e30448f6cab4eb4db377fe`. Repository and clean-package Zed validator checks and the live OpenClaw native validator passed. Dirty runtime source and package-overwrite rejection tests passed; see build-checks.json. Native install completed for agent main. Manifest hashes match installed files.
 
@@ -44,3 +44,14 @@ The pilot observed an earlier not-installed sentence while release documentation
 Rollback/recovery was exercised after the pilot ended: only the new skill was moved outside discovery, its absence checked, then restored. Native discovery and manifest hashes were rechecked. See rollback-check.json. No restart, core-file change, fleet rollout or scheduled monitor occurred.
 
 Business execution still requires the selected venture's Start Brief, authority, owners and reviews. Skill build/install is complete; operational access verification is not.
+
+
+## Final access repair and readiness
+
+Jack explicitly directed Cody or Amanda to ensure the required people, including Marsha, have access. Amanda inspected current duties and the master, then used her own approved MCP to add only the two standing operators: Amanda 1213974002925107 and Marsha 1214051396458813. Jack remains owner. No live venture, specialist or human reviewer has been selected, so no additional people were invented or added. See asana-membership-repair.md for before/after, default editor access, preserved content and rollback. Individual membership-role endpoint was unavailable; no individual role override is claimed. No task-write test was performed.
+
+Cody independently read back all three members through Jack's connector. Amanda verified her own project/task reads and unchanged 23-task master. Marsha then repeated her own identity and the exact project/task reads successfully at 2026-10-26 20:17:57 MDT. Her original Forbidden errors are resolved. The evidence supports missing explicit object membership as the repaired access condition; it does not establish every underlying guest/policy detail. See asana-access-recheck.md.
+
+Marsha verified GOG authentication with the existing approved account, read a source-backed existing venture folder and its parent metadata, and fetched the new operating SOP through her approved Notion OAuth route. See drive-access-check.md. The private scoped z-drive-gog registry was not located; its helper preflight remains incomplete. Before using that registry-based workflow for a selected venture, configure/verify its real folder, archive/template mappings and protected receipts/cache. This is a recorded configuration prerequisite, not a failed account authentication or permission test. No venture was selected or new Drive sharing granted during release.
+
+The installed skill is ready for intake and coordination with the tested Notion and Asana sources. Full venture execution still requires its real working project, chosen owners/reviewers, source/output folders, necessary write permissions and business authority. Do not label these future, venture-specific checks completed. No live venture has been activated.

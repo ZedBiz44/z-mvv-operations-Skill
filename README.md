@@ -41,4 +41,4 @@ The skill depends on the installed `z-agent-communication` standard and existing
 
 Operating SOP: https://app.notion.com/p/406a3e33d58181a680d3d274b6d1bc2a
 
-Release: installed on Marsha; scenario checks passed; live Asana access blocked. See [release evidence](docs/release.md).
+Release: installed on Marsha; scenario and source-access checks passed. Ready for venture intake; selected-venture file setup and write permissions must still be verified. See [release evidence](docs/release.md).
