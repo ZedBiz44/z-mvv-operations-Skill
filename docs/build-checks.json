@@ -1,0 +1,11 @@
+{
+  "reject_uncommitted_runtime": {
+    "passed": true,
+    "message": "Runtime input differs from source commit: SKILL.md"
+  },
+  "preserve_existing_package": {
+    "passed": true,
+    "message": "Package already exists; preserve it and build in a fresh checkout"
+  },
+  "runtime_restored": true
+}

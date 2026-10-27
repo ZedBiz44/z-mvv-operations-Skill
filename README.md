@@ -38,3 +38,7 @@ Operational scope: coordinate authorized internal records and specialist handoff
 Install the validated `dist/z-mvv-operations` folder into Marsha's verified workspace skill root, preserving an existing copy if present. Check discovery with an explicit agent owner and use a fresh session for behavior testing. Preserve unrelated skills, core files, schedules and active work.
 
 The skill depends on the installed `z-agent-communication` standard and existing approved business-system routes. It creates no tools or background schedule. Use the existing venture SOP instead of copying it into this repository.
+
+Operating SOP: https://app.notion.com/p/406a3e33d58181a680d3d274b6d1bc2a
+
+Release: installed on Marsha; scenario checks passed; live Asana access blocked. See [release evidence](docs/release.md).

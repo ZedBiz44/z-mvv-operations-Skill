@@ -1,6 +1,6 @@
 # Initial Marsha release
 
-Date: 2026-10-26 | Maintainer: Cody | State: Validation and pilot pending
+Date: 2026-10-26 | Maintainer: Cody | State: Installed; scenario checks passed; operational access blocked
 
 ## Scope and authority
 
@@ -31,4 +31,16 @@ Before installation, verify the exact destination and preserve any existing vers
 
 ## Results
 
-Pending execution. Source commit, checks and actual pilot results will be added before completion is claimed. Business launch readiness still requires the selected venture's Start Brief, authority, owners and reviews.
+Runtime source commit: `ba99850184935e9688e30448f6cab4eb4db377fe`. Repository and clean-package Zed validator checks and the live OpenClaw native validator passed. Dirty runtime source and package-overwrite rejection tests passed; see build-checks.json. Native install completed for agent main. Manifest hashes match installed files.
+
+Fresh-session pilot `7d5d75e9-102d-4421-83a7-fc1498d7946f` completed with exit 0 and saved the actual deliverable in pilot-output.md. It read the installed MVV and communication skills. The newsletter, baseball-bat, membership-resume and three-day-results scenarios preserved the distinct venture routes, initial review, real review completion, uncertain-write recovery and honest interpretation of early results. Draft assignments were not dispatched. No venture was launched.
+
+Marsha fetched both actual Notion sources through her approved OAuth route. Her approved Asana MCP returned the expected Marsha user GID `1214051396458813` and workspace `11298561585567`, but exact project `1219907901178383` and task `1219908002780759` reads returned Forbidden. Therefore live workflow readiness is blocked. Cody separately read the master through Jack's connector: privacy is public_to_workspace and the returned project member list contains Jack only. This does not establish why Marsha is denied (guest/object access or route policy remains unproven). No account or permission change was made. An authorized Asana administrator must verify and correct access to those exact objects, then repeat the same Marsha identity and object reads. Do not substitute Jack's connection as Marsha's test.
+
+Drive binary/version/schema availability passed; authenticated account mapping and venture-folder access were not tested. Verify those through the existing approved private registry before Drive operations. No client/venture folder was selected in this request.
+
+The pilot observed an earlier not-installed sentence while release documentation was being updated. The checklist was subsequently fetched and that sentence is absent; the final source links now point to this release record.
+
+Rollback/recovery was exercised after the pilot ended: only the new skill was moved outside discovery, its absence checked, then restored. Native discovery and manifest hashes were rechecked. See rollback-check.json. No restart, core-file change, fleet rollout or scheduled monitor occurred.
+
+Business execution still requires the selected venture's Start Brief, authority, owners and reviews. Skill build/install is complete; operational access verification is not.
