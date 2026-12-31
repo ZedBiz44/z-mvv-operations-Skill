@@ -2,9 +2,9 @@
 
 Use only fields needed for the actual work. Fill in real names and destinations before dispatch. Keep these inside existing business records and Asana tasks.
 
-## Start Brief
+## Venture Brief, Assets-Record and Biz-Plan
 
-- Direction and first useful outcome; starting route A, B or deliberately both.
+- Keep direction in the Venture Brief and inventory in the Assets-Record. Use both for the Biz-Plan. Link the main Drive folder, Info Doc and dashboard. Choose the mix of marketing assets, awareness and offers the plan calls for.
 - Audience and reason to join or buy; offer/delivery details only when relevant.
 - Existing authority and its decision link; unresolved decisions with Marsha's recommendation.
 - Resources, source links, venture home, search coverage and reuse/adapt/create choices.

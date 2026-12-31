@@ -12,9 +12,7 @@ Do not use this skill to authorize a new launch, budget, customer commitment, sy
 
 ## Operating sources
 
-- [Venture SOP](https://app.notion.com/p/405a3e33d58181cea2f4f7f840f71f87)
-- [Start checklist](https://app.notion.com/p/405a3e33d58181429944fe770aae4a38)
-- [Skill requirements](https://app.notion.com/p/405a3e33d5818138a9f1e1cc04344a5d)
+- [Venture-Plan-Setup-Implementation-SOP](https://app.notion.com/p/43ca3e33d58181f68c50eeed4d9193ff)
 - [Asana master](https://app.asana.com/1/11298561585567/project/1219907901178383)
 - [Communication standard](https://github.com/ZedBiz44/z-agent-communication-Skill)
 
