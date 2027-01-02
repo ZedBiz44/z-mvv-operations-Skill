@@ -12,6 +12,10 @@ Use only fields needed for the actual work. Fill in real names and destinations 
 - Jack's initial review and corrections; agreed owners/reviewers and backup coverage.
 - Next useful action, accountable owner and actual working-project link.
 
+## Dashboard handoff
+
+- Return the Brief, Biz-Plan, Assets-Record, marketing assets plan, Website Plan, promotions plan and product or offer plan links with the dashboard, Info Doc and main Drive folder. Identify exclusions, incomplete connections and checks actually performed.
+
 ## Assignment and handoff
 
 Address one owner. Explain the result this task supports and what to do using the actual linked source. Name the deliverable and exact destination. State the finish check, reviewer, actual timing where agreed, what may proceed and what requires a named decision. On handoff, add the finished link, checks performed, remaining issue and next recipient. Confirm receipt and usability.
